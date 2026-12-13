@@ -13,7 +13,7 @@ agent behind that idea as a problem-agnostic core: you describe your problem in 
 neglecting the rest. No domain model is included: the problem is yours to plug in.
 
 It is the general-purpose core of the agent behind *Deep Reinforcement Learning Enabled Max-Min Fairness
-in Stacked Intelligent Metasurfaces Assisted MISO Downlink* (Patel & Jindal, IEEE TMLCN). The paper's
+in Stacked Intelligent Metasurfaces Assisted MISO Downlink* (Patel & Jindal, IEEE TMLCN, 2026, Early Access). The paper's
 stacked-metasurface system model and experiments are not part of this repository; see
 [Relationship to the paper](#relationship-to-the-paper).
 
